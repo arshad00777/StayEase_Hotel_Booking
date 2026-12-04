@@ -1,0 +1,292 @@
+/* ========================================
+   1. Global Styles
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font: 16px system-ui, sans-serif;
+    background: #f4f7f8;
+    color: #17343c;
+}
+
+
+/* ========================================
+   2. Header and Navigation
+======================================== */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 6%;
+    background: white;
+    gap: 12px;
+}
+
+header a {
+    font-size: 28px;
+    font-weight: 850;
+    cursor: pointer;
+}
+
+header span {
+    color: #008a80;
+}
+
+nav {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+
+/* ========================================
+   3. Main Container
+======================================== */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 24px;
+}
+
+
+/* ========================================
+   4. Buttons
+======================================== */
+
+button {
+    background: #007c72;
+    color: white;
+    border: 0;
+    border-radius: 9px;
+    padding: 12px 17px;
+    cursor: pointer;
+    font-weight: 650;
+}
+
+button:hover {
+    background: #005e57;
+}
+
+.secondary {
+    background: #48636a;
+}
+
+
+/* ========================================
+   5. Input Fields and Forms
+======================================== */
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b8c9cd;
+    border-radius: 8px;
+    font: inherit;
+    background: white;
+    color: #17343c;
+}
+
+label {
+    display: grid;
+    gap: 6px;
+    font-weight: 600;
+}
+
+form {
+    display: grid;
+    gap: 14px;
+}
+
+
+/* ========================================
+   6. Hero Section
+======================================== */
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        #103b43,
+        #087e77
+    );
+
+    color: white;
+    padding: 65px 40px;
+    border-radius: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 60px);
+    max-width: 700px;
+    margin: 12px 0;
+}
+
+
+/* ========================================
+   7. Hotel Search Section
+======================================== */
+
+.search {
+    display: flex;
+    gap: 10px;
+    max-width: 650px;
+    margin-top: 25px;
+}
+
+
+/* ========================================
+   8. Hotel Cards and Dashboard Grid
+======================================== */
+
+.cards {
+    display: grid;
+
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(245px, 1fr)
+    );
+
+    gap: 18px;
+    margin: 20px 0;
+}
+
+
+/* ========================================
+   9. Cards and Panels
+======================================== */
+
+article,
+.panel {
+    background: white;
+    padding: 22px;
+    border-radius: 16px;
+    border: 1px solid #dce7e8;
+}
+
+
+/* ========================================
+   10. Hotel Images
+======================================== */
+
+article img,
+.placeholder {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* Default Hotel Image Placeholder */
+
+.placeholder {
+    display: grid;
+    place-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #d2eee7,
+        #a3c6ce
+    );
+
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+/* Card Buttons */
+
+article button {
+    margin: 10px 6px 0 0;
+}
+
+
+/* ========================================
+   11. Dashboard Panels
+======================================== */
+
+.panel {
+    margin: 20px 0;
+}
+
+
+/* ========================================
+   12. Login and Registration Forms
+======================================== */
+
+.auth {
+    max-width: 450px;
+    margin: 40px auto;
+}
+
+
+/* ========================================
+   13. Notification Messages
+======================================== */
+
+.notice {
+    padding: 14px;
+    background: #d8eee8;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+
+/* ========================================
+   14. Booking and Reservation Cards
+======================================== */
+
+.booking {
+    margin: 12px 0;
+}
+
+
+/* ========================================
+   15. Footer Section
+======================================== */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #567078;
+}
+
+
+/* ========================================
+   16. Heading Styles
+======================================== */
+
+h1 {
+    text-transform: capitalize;
+}
+
+
+/* ========================================
+   17. Responsive Mobile Design
+======================================== */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        padding: 30px 20px;
+    }
+
+    .search {
+        flex-direction: column;
+    }
+
+    main {
+        padding: 14px;
+    }
+
+}
